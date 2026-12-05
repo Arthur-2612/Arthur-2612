@@ -7,7 +7,7 @@
 
   <!-- Texto animado digitando -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=4285F4&center=true&vCenter=true&width=550&lines=Apaixonado+por+Dados%2C+IA+e+Inova%C3%A7%C3%A3o;Explorando+o+universo+de+Google+Cloud;Criando+Sistemas+Multi-Agentes+inteligentes;Sempre+aprendendo+e+construindo+coisas+novas!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=4285F4&center=true&vCenter=true&width=780&lines=Apaixonado+por+Dados%2C+IA+e+Inova%C3%A7%C3%A3o;Explorando+o+universo+de+Google+Cloud;Criando+Sistemas+Multi-Agentes+inteligentes;Sempre+aprendendo+e+construindo+coisas+novas!" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -75,14 +75,14 @@ Fique super à vontade para passear pelos meus repositórios! Aqui você vai enc
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">📊 Ci-ncia-de-Dados</h3>
+      <h3 align="center">🔄 sistema-trocas-alunos</h3>
       <p align="center">
-        <a href="https://github.com/Arthur-2612/Ci-ncia-de-Dados">
-          <img src="https://img.shields.io/badge/Conhecer_Projeto-blue?style=flat-square&logo=github" alt="Data Science Repo"/>
+        <a href="https://github.com/Arthur-2612/sistema-trocas-alunos">
+          <img src="https://img.shields.io/badge/Conhecer_Projeto-blue?style=flat-square&logo=github" alt="Sistema de Trocas Repo"/>
         </a>
       </p>
-      <p>Projetos práticos de exploração e análise estatística de dados (EDA), tratamento de dados relacionais e visualização gráfica com Python.</p>
-      <p><b>Tecnologias:</b> <code>Python</code> <code>Jupyter Notebook</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code></p>
+      <p>Plataforma web (<b>SENAI Exchange</b>) para troca de materiais acadêmicos entre alunos em arquitetura <b>MVC</b>, com APIs REST, modelagem relacional e ambiente conteinerizado.</p>
+      <p><b>Tecnologias:</b> <code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Spring Data JPA</code> <code>Docker</code></p>
     </td>
     <td width="50%">
       <h3 align="center">⚡ meu-projeto-nextjs</h3>
