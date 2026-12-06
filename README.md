@@ -1,5 +1,10 @@
 <div align="center">
 
+  <!-- Banner de Cabeçalho -->
+  <img src="./assets/banner.jpg" alt="Arthur Faria e Silva - Data, IA & Tecnologia" width="100%" />
+
+  <br/><br/>
+
   # Olá! Sou o Arthur Faria e Silva 😁👋
   ### Que prazer ter você por aqui! Seja muito bem-vindo(a)!
 
